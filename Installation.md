@@ -1,13 +1,11 @@
-## Installation
-
-### Prerequisites
+## Prerequisites
 
 - **Bun**: Ensure you have [Bun](https://bun.sh/) installed as your JavaScript runtime.
 - **Git**: For cloning the repository (if applicable).
 
-### Steps
+## Steps
 
-#### 1. Clone the Repository
+### 1. Clone the Repository
 
 Clone the CLI tool repository to your local machine:
 
@@ -16,7 +14,7 @@ git clone https://github.com/yourusername/sveltekit-cli.git
 cd sveltekit-cli
 ```
 
-#### 2. Install Dependencies
+### 2. Install Dependencies
 
 The CLI tool uses [Commander](https://github.com/tj/commander.js) for command parsing and [Chalk](https://github.com/chalk/chalk) for terminal coloring.
 
@@ -26,11 +24,11 @@ Install dependencies using Bun:
 bun install
 ```
 
-#### 3. Compile the Script to an Executable
+### 3. Compile the Script to an Executable
 
 To use the CLI tool as a system-wide executable, you need to compile it into a native executable using Bun's compiler. Follow these steps:
 
-##### a. Run the Compile Command
+#### a. Run the Compile Command
 
 The project includes a `compile` script in `package.json` that uses Bun to compile the CLI tool into an executable.
 
@@ -49,7 +47,7 @@ This command will generate an executable named `sv-atrisan` in the `./build` dir
 > }
 > ```
 
-##### b. Move the Executable to a Directory in Your PATH or Create a New Directory
+#### b. Move the Executable to a Directory in Your PATH or Create a New Directory
 
 To make the `sv-atrisan` command accessible from anywhere in your terminal, you can either move it to a directory that's already included in your system's `PATH` or create a new directory and add it to the `PATH`.
 
@@ -105,7 +103,7 @@ To make the `sv-atrisan` command accessible from anywhere in your terminal, you 
      - Click **New** and add the path to the directory containing `sv-atrisan.exe` (e.g., `C:\Program Files\sv-atrisan\`).
      - Click **OK** to save changes.
 
-##### c. Verify the Installation
+#### c. Verify the Installation
 
 After moving the executable or updating your `PATH`, verify that the CLI tool is accessible by running:
 
